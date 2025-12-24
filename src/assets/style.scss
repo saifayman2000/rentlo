@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+
+/* FAQ PrimeVue customization */
+.p-accordionpanel  {
+  @apply border-1! border-gray-600 rounded-[100px] px-2 py-1 bg-white;
+}
+
+.p-accordionpanel-active{
+  @apply  rounded-[20px];
+  .headertitle{
+    @apply text-red-600!;
+  }
+}
+.p-accordionheader{
+  @apply bg-transparent!;
+}
+
+.faq-accordion .p-accordion-header-text {
+  @apply font-medium text-gray-800;
+}
+
+.faq-accordion .p-accordion-tab-active .p-accordion-header-text {
+  @apply text-blue-600;
+}
+
+.faq-accordion .p-accordion-content {
+  @apply px-6 pb-4 pt-2 text-gray-500;
+}
+
+.faq-accordion .p-accordion-tab {
+  @apply overflow-hidden;
+}
+
+
+.p-dialog-header{
+  @apply p-0!
+}
+
+
+.p-datepicker-input{
+  @apply border-0! shadow-none!;
+}
